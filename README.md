@@ -42,9 +42,9 @@ This is my Task 2 for the VirtualWorks Cloud Computing internship. It is a small
 
 | Check | Result |
 |---|---|
-| The live link opens over `https://` with a padlock | _fill after testing_ |
-| A wrong address (for example `/this-page-does-not-exist`) shows my 404 page | _fill after testing_ |
-| The site is readable on a phone without zooming | _fill after testing_ |
-| A new commit updates the live site. Time taken: | _fill after testing (minutes)_ |
+| The live link opens over `https://` with a secure connection | Yes. GitHub Pages turns on HTTPS for `github.io` sites, and the browser shows the connection as secure. |
+| A wrong address (for example `/portfolio-site/abc`) shows my 404 page | Yes. My custom "Page not found" page opens with its styling. |
+| The site is readable on a phone without zooming | Yes. The text is readable and the menu works on a phone. |
+| A new commit updates the live site. Time taken: | Yes. About 4 minutes: I pushed at 4:58 PM and the change was live at 5:02 PM. |
 
 The details of each test change are in [deploy-log.md](deploy-log.md).
