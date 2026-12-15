@@ -1,0 +1,22 @@
+:root {
+  --bg: #fbfaf7; --text: #1d1d1f; --muted: #5f6368; --accent: #2457d6; --card: #ffffff; --line: #e6e3dc;
+  --radius: 14px; --max: 60rem;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+a { color: var(--accent); }
+header { border-bottom: 1px solid var(--line); background: var(--card); }
+nav { max-width: var(--max); margin: 0 auto; padding: 0.9rem 1.2rem; display: flex; gap: 1.2rem; align-items: center; flex-wrap: wrap; }
+nav .brand { font-weight: 700; margin-right: auto; text-decoration: none; color: var(--text); }
+nav a { text-decoration: none; }
+nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+main { max-width: var(--max); margin: 0 auto; padding: 2.5rem 1.2rem 4rem; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 0.6rem; }
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 40rem; }
+.button { display: inline-block; margin-top: 1rem; padding: 0.7rem 1.2rem; border-radius: 999px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: 1.5rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; }
+.card h2 { font-size: 1.15rem; margin: 0 0 0.4rem; }
+.tag { display: inline-block; font-size: 0.8rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0.1rem 0.6rem; margin-right: 0.3rem; }
+.avatar { width: 7rem; height: 7rem; border-radius: 50%; display: block; margin-bottom: 1rem; }
+footer { border-top: 1px solid var(--line); text-align: center; padding: 1.5rem; color: var(--muted); font-size: 0.9rem; }
