@@ -55,16 +55,16 @@ When a visitor opens the live address:
 
 Tick each box only after testing the live site.
 
-- [ ] The repository is **Public**.
-- [ ] The live website opens over `https://`.
-- [ ] Home, Projects and About navigation works.
-- [ ] The site is readable on a phone, and the mobile menu works.
-- [ ] A wrong address (for example `/portfolio-site/hi`) shows my custom 404 page, and its home button works.
-- [ ] A small visible change was pushed and the deploy time is written below.
+- [x] The repository is **Public**.
+- [x] The live website opens over `https://`.
+- [x] Home, Projects and About navigation works.
+- [x] The site is readable on a phone, and the mobile menu works.
+- [x] A wrong address (for example `/portfolio-site/hi`) shows my custom 404 page, and its home button works.
+- [x] A small visible change was pushed and the deploy time is written below.
 
 ## Deployment log
 
 | # | Change pushed | Commit time | Live on the site at | Minutes | Notes |
 |---|---|---|---|---|---|
 | 1 | Small text change in `index.html` (earlier version of the site) | 4:58 PM | 5:02 PM | 4 | Refreshed with Ctrl+F5 until it showed. |
-| 2 | Switched to the new portfolio design | | | | |
+| 2 | Switched to the new portfolio design | 3:38 PM | 3:39 PM | 1 | Faster than test 1, so deploy time varies. I refreshed with Ctrl+F5 until the new design showed. |
