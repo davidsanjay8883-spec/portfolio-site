@@ -3,22 +3,72 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>David: portfolio</title>
-  <meta name="description" content="David is a college student and beginner full-stack developer learning web development and cloud computing.">
+  <meta name="description" content="David Sanjay — Computer Science and Engineering student learning software development, web technologies and cloud computing.">
+  <meta name="theme-color" content="#0b1020">
+  <title>David Sanjay | CSE Student & Developer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header><nav><a class="brand" href="index.html">David</a><a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a></nav></header>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html"><span class="logo-mark">D</span><span>David<span class="accent">.</span></span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+  </header>
+
   <main>
-    <h1>Hi, I am David.</h1>
-    <p class="lead">I am a college student and a beginner full-stack developer. I build small web projects and I am learning cloud computing through the VirtualWorks internship.</p>
-    <a class="button" href="projects.html">See my projects</a>
-    <div class="grid">
-      <div class="card"><h2>What I am learning</h2><p>Cloud computing, Git, GitHub Pages and web development basics.</p></div>
-      <div class="card"><h2>Currently building</h2><p>This website, hosted on GitHub Pages with HTTPS and a CDN.</p></div>
-      <div class="card"><h2>Contact</h2><p>Find me on GitHub: <a href="https://github.com/davidsanjay8883-spec">davidsanjay8883-spec</a></p></div>
-    </div>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE & ENGINEERING STUDENT</p>
+        <h1>Learning today.<br><span class="gradient-text">Building for tomorrow.</span></h1>
+        <p class="hero-text">Hi, I'm <strong>David Sanjay</strong>. I'm a CSE student who enjoys exploring programming, web development and emerging technologies. This is my space to share what I'm learning and building.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="projects.html">Explore my work <span>↗</span></a>
+          <a class="btn btn-secondary" href="about.html">More about me</a>
+        </div>
+        <div class="hero-meta"><span>📍 India</span><span>✦ Curious by nature</span><span>⌘ Always learning</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-top"><i></i><i></i><i></i><span>hello_world.java</span></div>
+          <div class="code-lines">
+            <p><span class="line-no">01</span><span class="purple">public class</span> <span class="blue">David</span> {</p>
+            <p><span class="line-no">02</span>&nbsp;&nbsp;<span class="purple">public static void</span> main() {</p>
+            <p><span class="line-no">03</span>&nbsp;&nbsp;&nbsp;&nbsp;String goal = <span class="green">"Keep learning"</span>;</p>
+            <p><span class="line-no">04</span>&nbsp;&nbsp;&nbsp;&nbsp;build();</p>
+            <p><span class="line-no">05</span>&nbsp;&nbsp;}</p>
+            <p><span class="line-no">06</span>}</p>
+          </div>
+          <div class="window-footer"><span class="pulse"></span> Ready to create something</div>
+        </div>
+        <div class="float-card float-top">✦ <span>Ideas into projects</span></div>
+        <div class="float-card float-bottom"><b>01</b><span>Step by step<br>progress</span></div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading"><div><p class="eyebrow">WHAT I'M INTO</p><h2>Areas I'm exploring</h2></div><p class="section-note">A growing set of skills, built through practice and curiosity.</p></div>
+      <div class="interest-grid">
+        <article class="interest-card"><span class="icon-tile blue-tile">⌘</span><h3>Programming</h3><p>Practising problem-solving and learning programming fundamentals with Java and Python.</p><span class="mini-label">JAVA · PYTHON</span></article>
+        <article class="interest-card"><span class="icon-tile violet-tile">⌁</span><h3>Web Development</h3><p>Creating responsive websites and learning how the frontend and backend fit together.</p><span class="mini-label">HTML · CSS · WEB</span></article>
+        <article class="interest-card"><span class="icon-tile mint-tile">☁</span><h3>Cloud Computing</h3><p>Understanding repositories, static hosting, deployment workflows and content delivery networks.</p><span class="mini-label">GIT · CLOUD · CDN</span></article>
+      </div>
+    </section>
+
+    <section class="callout container">
+      <div><p class="eyebrow">CURRENT LEARNING GOAL</p><h2>Turning concepts into working projects.</h2><p>I'm building my foundation one practical task at a time — from writing code to publishing a website on the cloud.</p></div>
+      <a class="btn btn-light" href="projects.html">See project notes <span>→</span></a>
+    </section>
   </main>
-  <footer>Made by David. Hosted as a static website.</footer>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="index.html"><span class="logo-mark">D</span><span>David<span class="accent">.</span></span></a><p>Designed and built with HTML & CSS. Hosted as a static website.</p><span>© <span id="year">2026</span> David Sanjay</span></div></footer>
+  <script src="script.js"></script>
 </body>
 </html>

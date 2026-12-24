@@ -3,20 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects: David</title>
-  <meta name="description" content="Projects by David: a cloud architecture design for a college event portal and this static website.">
+  <meta name="description" content="Learning projects and concepts explored by David Sanjay.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Projects | David Sanjay</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header><nav><a class="brand" href="index.html">David</a><a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About</a></nav></header>
-  <main>
-    <h1>Projects</h1>
-    <p class="lead">Things I have designed or built while learning cloud computing and web development.</p>
-    <div class="grid">
-      <div class="card"><h2>College Event Portal: cloud design</h2><p>An AWS architecture for a college event portal: DNS, CDN, load balancer, auto scaling web servers, database, file storage and backups. Task 1 of the VirtualWorks internship.</p><span class="tag">AWS</span><span class="tag">Architecture</span><span class="tag">draw.io</span></div>
-      <div class="card"><h2>This website</h2><p>A static site deployed from GitHub to a CDN, with HTTPS and a custom 404 page. Task 2 of the VirtualWorks internship.</p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">GitHub Pages</span><p><a href="https://github.com/davidsanjay8883-spec/portfolio-site">Code</a></p></div>
-    </div>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="logo" href="index.html"><span class="logo-mark">D</span><span>David<span class="accent">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links"><a href="index.html">Home</a><a class="active" href="projects.html">Projects</a><a href="about.html">About</a></div>
+  </nav></header>
+  <main class="container page-main">
+    <section class="page-intro"><p class="eyebrow">MY LEARNING JOURNEY</p><h1>Projects & <span class="gradient-text">experiments.</span></h1><p class="hero-text">A selection of project ideas and practical work I'm exploring. Items marked as concepts are plans or learning explorations, not claims of completed software.</p></section>
+    <section class="project-list">
+      <article class="project-card project-featured"><div class="project-number">01 / CLOUD COMPUTING</div><div class="project-content"><div class="project-tags"><span>HTML</span><span>CSS</span><span>GitHub Pages</span></div><h2>Personal Portfolio Website</h2><p>A responsive, multi-page static website created to practise the complete cloud-hosting workflow: building pages, publishing a public repository, deploying with HTTPS and handling missing-page requests.</p><div class="project-status"><span class="status-dot"></span> Internship task project</div></div><div class="project-symbol">☁</div></article>
+      <article class="project-card"><div class="project-number">02 / WEB PLATFORM CONCEPT</div><div class="project-content"><div class="project-tags"><span>Web Development</span><span>Student Tools</span></div><h2>EventNova</h2><p>A college project concept for a web-based event registration and certificate-generation platform. The idea is to make it easier for students to discover events and for organisers to manage registrations.</p><div class="project-status status-muted">Project concept</div></div><div class="project-symbol symbol-violet">✧</div></article>
+      <article class="project-card"><div class="project-number">03 / EMERGING TECHNOLOGY</div><div class="project-content"><div class="project-tags"><span>Quantum Computing</span><span>AI</span><span>Learning Platform</span></div><h2>Interactive Quantum Learning</h2><p>An explored project idea for helping students understand quantum computing through guided explanations, visual circuit building and algorithm simulations.</p><div class="project-status status-muted">Exploration</div></div><div class="project-symbol symbol-mint">◈</div></article>
+    </section>
+    <div class="note-panel"><strong>Note</strong><p>This portfolio is a learning showcase. Project descriptions distinguish practical work from concepts that are still being explored.</p></div>
   </main>
-  <footer>Made by David. Hosted as a static website.</footer>
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="index.html"><span class="logo-mark">D</span><span>David<span class="accent">.</span></span></a><p>Designed and built with HTML & CSS. Hosted as a static website.</p><span>© <span id="year">2026</span> David Sanjay</span></div></footer>
+  <script src="script.js"></script>
 </body>
 </html>

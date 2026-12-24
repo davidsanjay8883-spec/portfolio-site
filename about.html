@@ -3,18 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About: David</title>
-  <meta name="description" content="About David, a college student learning web development and cloud computing.">
+  <meta name="description" content="About David Sanjay, a Computer Science and Engineering student.">
+  <meta name="theme-color" content="#0b1020">
+  <title>About | David Sanjay</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header><nav><a class="brand" href="index.html">David</a><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html" aria-current="page">About</a></nav></header>
-  <main>
-    <img class="avatar" src="avatar.svg" alt="Avatar with the letter D">
-    <h1>About me</h1>
-    <p class="lead">I am a college student learning web development and cloud computing. I enjoy building small projects, and I want to understand how real applications are hosted, scaled and kept secure.</p>
-    <div class="card"><h2>Skills</h2><p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Git</span><span class="tag">Cloud basics</span></p></div>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="logo" href="index.html"><span class="logo-mark">D</span><span>David<span class="accent">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links"><a href="index.html">Home</a><a href="projects.html">Projects</a><a class="active" href="about.html">About</a></div>
+  </nav></header>
+  <main class="container page-main">
+    <section class="page-intro"><p class="eyebrow">A LITTLE INTRODUCTION</p><h1>Curious mind.<br><span class="gradient-text">Growing skills.</span></h1><p class="hero-text">I'm David Sanjay, a Computer Science and Engineering student at VSB Engineering College. I'm at the beginning of my project-building journey and focused on learning by understanding how things work.</p></section>
+    <section class="about-layout">
+      <article class="about-panel"><span class="icon-tile blue-tile large-icon">D</span><h2>My approach</h2><p>I prefer understanding the mechanism behind a technology before jumping into code. I learn by breaking topics into smaller steps, practising fundamentals and gradually turning ideas into working projects.</p><p>My current interests include software development, web technologies, cloud computing and emerging areas such as AI and quantum computing.</p></article>
+      <article class="about-panel"><h2>Learning roadmap</h2><ul class="roadmap"><li><span>01</span><div><b>Programming foundations</b><small>Practise logic, Java and Python.</small></div></li><li><span>02</span><div><b>Build for the web</b><small>Learn HTML, CSS and responsive layouts.</small></div></li><li><span>03</span><div><b>Understand the cloud</b><small>Use Git, repositories and static hosting.</small></div></li><li><span>04</span><div><b>Make practical projects</b><small>Apply concepts and document what I learn.</small></div></li></ul></article>
+    </section>
+    <section class="skills-section"><p class="eyebrow">CURRENTLY STUDYING</p><h2>Tools & topics</h2><div class="skill-cloud"><span>Java</span><span>Python</span><span>HTML</span><span>CSS</span><span>Git & GitHub</span><span>Cloud Computing</span><span>DBMS</span><span>Data Structures</span><span>AI fundamentals</span></div></section>
   </main>
-  <footer>Made by David. Hosted as a static website.</footer>
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="index.html"><span class="logo-mark">D</span><span>David<span class="accent">.</span></span></a><p>Designed and built with HTML & CSS. Hosted as a static website.</p><span>© <span id="year">2026</span> David Sanjay</span></div></footer>
+  <script src="script.js"></script>
 </body>
 </html>
