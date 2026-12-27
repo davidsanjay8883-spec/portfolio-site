@@ -2,7 +2,7 @@
 
 **Live website: https://davidsanjay8883-spec.github.io/portfolio-site/**
 
-A responsive three-page personal portfolio built with HTML, CSS and a small amount of JavaScript. I made it for the VirtualWorks Cloud Computing internship task **Host a Static Website on the Cloud** and published it with GitHub Pages.
+A responsive three-page personal portfolio built with HTML and CSS only. I made it for the VirtualWorks Cloud Computing internship task **Host a Static Website on the Cloud** and published it with GitHub Pages.
 
 ## Pages and features
 
@@ -10,15 +10,14 @@ A responsive three-page personal portfolio built with HTML, CSS and a small amou
 - `projects.html`: Project work, with ideas clearly labelled as concepts
 - `about.html`: Introduction, learning approach and current study areas
 - `404.html`: Custom page-not-found page
-- `styles.css` and `script.js`: Shared design, mobile menu and current year
+- `styles.css`: Shared design, responsive layout and the CSS-only mobile menu
 - `assets/`: Favicon and the static hosting diagram
 - No build tools or server-side code are needed
 
 ## Technologies
 
 - HTML5 for page structure
-- CSS3 for layout and responsive design
-- JavaScript for the mobile menu and the current year
+- CSS3 for layout, responsive design and the mobile menu
 - Git and GitHub for version control and source hosting
 - GitHub Pages for hosting, with HTTPS
 
@@ -34,7 +33,7 @@ A responsive three-page personal portfolio built with HTML, CSS and a small amou
 
 *Diagram from the VirtualWorks task kit.*
 
-**Static hosting.** My site is made of ready-made files: HTML, CSS, JavaScript and images. There is no application server building a new page for each visitor, and no database. The host just stores the files and sends them exactly as they are. This makes the site simple, fast and cheap to run.
+**Static hosting.** My site is made of ready-made files: HTML, CSS and images. There is no application server building a new page for each visitor, and no database. The host just stores the files and sends them exactly as they are. This makes the site simple, fast and cheap to run.
 
 **CDN (Content Delivery Network).** A CDN is a network of servers in different places. It keeps copies of static files and sends them from a server close to the visitor. This reduces delay, helps when many people visit at the same time, and takes load off the main storage. HTTPS encrypts the connection between the browser and the host.
 
@@ -42,7 +41,7 @@ When a visitor opens the live address:
 
 1. The browser asks the host for a page.
 2. The host or its CDN sends back the files.
-3. The browser reads the HTML, downloads the linked CSS, JavaScript and images, and shows the page.
+3. The browser reads the HTML, downloads the linked CSS and images, and shows the page.
 
 ## What happens when I push a change
 
